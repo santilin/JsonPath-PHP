@@ -27,6 +27,9 @@ class Token
     const EXPRESSION_BEGIN = '(';
     const EXPRESSION_END = ')';
     const ALL = '*';
+    const QUOTE = '\'';
+    const DOUBLE_QUOTE = '"';
+    const ESCAPE = '\\';
     const COMA = ',';
     const COMMA = ',';
     const COLON = ':';
